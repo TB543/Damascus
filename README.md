@@ -58,3 +58,9 @@ All asset copyrights belong to their respective creators.
    ```bash
    python src/main.py
    ```
+
+---
+
+## Unity Clone
+
+Later on, I re-created this project using Unity Game engine. The main goal of this recreation was to simply learn how to use unity, not to create a finished project. Hence why only the character selection menu has been completed. This project has been discontinuted since then
